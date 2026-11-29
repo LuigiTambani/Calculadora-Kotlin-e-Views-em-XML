@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calculadora</string>
+    <string name="primeiro_operando">Primeiro número</string>
+    <string name="segundo_operando">Segundo número</string>
+    <string name="zero">0</string>
+    <string name="mais">+</string>
+    <string name="menos">−</string>
+    <string name="vezes">×</string>
+    <string name="dividido">÷</string>
+    <string name="soma">Soma</string>
+    <string name="subtracao">Subtração</string>
+    <string name="multiplicacao">Multiplicação</string>
+    <string name="divisao">Divisão</string>
+    <string name="resultado">Resultado</string>
+    <string name="divisao_por_zero">Não é possível dividir por zero.</string>
+    <string name="numero_invalido">Digite um número válido.</string>
+    <string name="salvar">Salvar na memória</string>
+    <string name="memoria">Memória</string>
+    <string name="memoria_vazia">Nenhum cálculo salvo.</string>
+    <string name="excluir">Excluir</string>
+    <string name="excluir_calculo">Excluir %1$s</string>
+    <string name="restaurar_calculo">Restaurar %1$s</string>
+    <string name="expressao">%1$s %2$s %3$s = %4$s</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:colorAccent">#216353</item>
+        <item name="android:textColorPrimary">#192722</item>
+        <item name="android:textColorSecondary">#52645D</item>
+        <item name="android:windowBackground">#F7FAF8</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+    <style name="OperationButton" parent="android:style/Widget.Material.Light.Button">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">52dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:textSize">23sp</item>
+        <item name="android:textColor">@color/operation_text</item>
+        <item name="android:backgroundTint">@color/operation_background</item>
+    </style>
+</resources>
